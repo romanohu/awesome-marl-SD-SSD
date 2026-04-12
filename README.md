@@ -1,11 +1,21 @@
 # Awesome MARL SD/SSD
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT) ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
-An awesome list of papers, implementations, websites, and videos on **Social Dilemmas (SD)** and **Sequential Social Dilemmas (SSD)** in MARL (Multi-Agent Reinforcement Learning).
+An awesome list of papers, implementations, websites, and videos on Social Dilemmas(SD) and Sequential Social Dilemmas(SSD) in MARL(Multi-Agent Reinforcement Learning).
 
 Contributions welcome! Feel free to open an Issue or Pull Request.
 
 ## Contents
+We list resources that employ machine learning, multi-agent learning/reinforcement learning approaches to address the following types of problems: \
+
+SD (Social Dilemma) : \
+A situation where each agent maximizing its own benefit leads to an inefficient or harmful outcome for the group as a whole.
+Cooperation is better for society overall, but each individual faces incentives to defect or free-ride.
+
+SSD (Sequential Social Dilemma) : \
+An extension of SD to repeated, time-extended interactions and policy learning.
+Cooperation or conflict emerges not from a single choice, but from the accumulation of actions over time.
+
 
 - [Papers](#papers)
   - [SD (Social Dilemmas)](#sd-social-dilemmas)

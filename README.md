@@ -6,7 +6,7 @@ An awesome list of papers, implementations, websites, and videos on Social Dilem
 Contributions welcome! Feel free to open an Issue or Pull Request.
 
 ## Contents
-We list resources that employ machine learning, multi-agent learning/reinforcement learning approaches to address the following types of problems: \
+We list resources that employ machine learning, multi-agent learning/reinforcement learning approaches to address the following types of problems.
 
 SD (Social Dilemma) : \
 A situation where each agent maximizing its own benefit leads to an inefficient or harmful outcome for the group as a whole.
